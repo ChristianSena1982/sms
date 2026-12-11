@@ -1,13 +1,12 @@
 {
-  "name": "setter-free",
+  "name": "vocalis-sms-gateway",
   "version": "1.0.0",
-  "description": "Setter vocale per Vocalis",
-  "main": "gemini-code-1793892286876.js",
+  "main": "server.js",
   "scripts": {
-    "start": "node gemini-code-1793892286876.js"
+    "start": "node server.js"
   },
   "dependencies": {
-    "express": "^4.19.2",
-    "groq-sdk": "^0.3.3"
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
   }
 }
